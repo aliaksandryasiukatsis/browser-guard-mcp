@@ -3,7 +3,7 @@
 ## Report a problem
 
 Do not open a public issue for a vulnerability. Use GitHub's private
-[security advisory](https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp/security/advisories/new)
+[security advisory](https://github.com/aliaksandryasiukatsis/browser-guard-mcp/security/advisories/new)
 form, or contact the maintainer through the address on the GitHub profile.
 
 Include:

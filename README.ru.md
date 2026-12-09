@@ -25,7 +25,7 @@ English version: [README.md](README.md).
 - [`@playwright/mcp`](https://github.com/microsoft/playwright-mcp) 0.0.76 или новее.
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp.git
+git clone https://github.com/aliaksandryasiukatsis/browser-guard-mcp.git
 cd browser-guard-mcp
 npm test
 ```
@@ -216,7 +216,7 @@ MIT. См. [LICENSE](LICENSE).
   "mcpServers": {
     "browser-guard": {
       "command": "npx",
-      "args": ["-y", "github:alexandryasukaitisss-cmd/browser-guard-mcp", "--config", "~/.config/browser-guard-mcp/config.json"]
+      "args": ["-y", "github:aliaksandryasiukatsis/browser-guard-mcp", "--config", "~/.config/browser-guard-mcp/config.json"]
     }
   }
 }

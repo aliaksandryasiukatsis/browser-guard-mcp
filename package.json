@@ -6,11 +6,11 @@
   "author": "Aliaksandr Yasiukaitsis",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp.git"
+    "url": "git+https://github.com/aliaksandryasiukatsis/browser-guard-mcp.git"
   },
-  "homepage": "https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp#readme",
+  "homepage": "https://github.com/aliaksandryasiukatsis/browser-guard-mcp#readme",
   "bugs": {
-    "url": "https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp/issues"
+    "url": "https://github.com/aliaksandryasiukatsis/browser-guard-mcp/issues"
   },
   "main": "src/router.cjs",
   "bin": {

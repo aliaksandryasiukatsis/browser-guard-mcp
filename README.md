@@ -1,10 +1,10 @@
 # Browser Guard MCP
 
-[![ci](https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp/actions/workflows/ci.yml)
+[![ci](https://github.com/aliaksandryasiukatsis/browser-guard-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/aliaksandryasiukatsis/browser-guard-mcp/actions/workflows/ci.yml)
 
 **Give your agent a browser, not your browser.**
 
-**Site:** <https://alexandryasukaitisss-cmd.github.io/browser-guard-mcp/>
+**Site:** <https://aliaksandryasiukatsis.github.io/browser-guard-mcp/>
 
 ![Terminal demo: public page opens, loopback is denied, local server receives 0 requests](docs/demo.svg)
 
@@ -33,7 +33,7 @@ Requirements:
 - [`@playwright/mcp`](https://github.com/microsoft/playwright-mcp) 0.0.76 or newer.
 
 ```sh
-git clone https://github.com/alexandryasukaitisss-cmd/browser-guard-mcp.git
+git clone https://github.com/aliaksandryasiukatsis/browser-guard-mcp.git
 cd browser-guard-mcp
 npm test
 ```
@@ -224,7 +224,7 @@ You can run the guard CLI directly from GitHub without cloning manually:
   "mcpServers": {
     "browser-guard": {
       "command": "npx",
-      "args": ["-y", "github:alexandryasukaitisss-cmd/browser-guard-mcp", "--config", "~/.config/browser-guard-mcp/config.json"]
+      "args": ["-y", "github:aliaksandryasiukatsis/browser-guard-mcp", "--config", "~/.config/browser-guard-mcp/config.json"]
     }
   }
 }
